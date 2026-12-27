@@ -1,2 +1,15 @@
-# Qr-Generator
-Finally a free and quick to use Qr Generator
+# Instant QR Generator
+
+Create a QR code from a URL or plain text and export it as PNG or SVG. The generator runs in your browser and needs no account or backend.
+
+## Run it
+
+Open [index.html](index.html) in a browser. If opening the file directly fails, serve the repository with `python3 -m http.server 8080` and visit `http://localhost:8080`. See the [run guide](HOW-TO-RUN.md) for other options.
+
+## Customize a code
+
+Enter a URL or text, choose a design preset, and adjust colors, gradients, corner shapes, and background transparency. You can add a label or upload a logo, choose an error correction level, and download the result. Scan the exported code before printing or sharing it, especially when using a logo or custom colors.
+
+## License
+
+[GNU General Public License v3.0](LICENSE.txt).
