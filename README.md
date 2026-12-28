@@ -10,6 +10,8 @@ Open [index.html](index.html) in a browser. If opening the file directly fails, 
 
 Enter a URL or text, choose a design preset, and adjust colors, gradients, corner shapes, and background transparency. You can add a label or upload a logo, choose an error correction level, and download the result. Scan the exported code before printing or sharing it, especially when using a logo or custom colors.
 
+The browser remembers your theme and design settings in local storage when available. Choose **Reset design** to return to the default styling. Upload the logo again after reloading the page because the saved design excludes the logo file.
+
 ## License
 
 [GNU General Public License v3.0](LICENSE.txt).
