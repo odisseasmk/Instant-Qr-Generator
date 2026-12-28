@@ -1,6 +1,6 @@
 # Instant QR Generator
 
-Create a QR code from a URL or plain text and export it as PNG or SVG. The generator runs in your browser and needs no account or backend.
+Create a QR code from a URL or plain text and export it as PNG or SVG. The generator runs in your browser and needs no account or backend. QR generation requires internet access to load `qr-code-styling` from `esm.sh`.
 
 ## Run it
 
